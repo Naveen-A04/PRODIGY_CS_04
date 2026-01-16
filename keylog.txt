@@ -1,0 +1,40 @@
+alphanumeric key h pressed
+'h' released
+alphanumeric key e pressed
+'e' released
+alphanumeric key l pressed
+'l' released
+alphanumeric key l pressed
+'l' released
+alphanumeric key o pressed
+'o' released
+special key Key.space pressed
+Key.space released
+alphanumeric key h pressed
+alphanumeric key o pressed
+'h' released
+'o' released
+alphanumeric key w pressed
+'w' released
+special key Key.space pressed
+Key.space released
+alphanumeric key d pressed
+alphanumeric key o pressed
+'d' released
+'o' released
+special key Key.space pressed
+Key.space released
+alphanumeric key y pressed
+'y' released
+alphanumeric key o pressed
+'o' released
+alphanumeric key u pressed
+'u' released
+special key Key.space pressed
+Key.space released
+alphanumeric key d pressed
+'d' released
+alphanumeric key o pressed
+'o' released
+special key Key.esc pressed
+Key.esc released
